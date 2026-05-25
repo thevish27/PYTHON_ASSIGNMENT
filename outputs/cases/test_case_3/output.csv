@@ -1,0 +1,5 @@
+agent_id,packages_delivered,total_distance,start_x,start_y,final_x,final_y,delivered_package_ids
+A1,0,0.0,75.0,94.0,75.0,94.0,
+A2,2,75.357,16.0,4.0,69.0,0.0,"P1,P4"
+A3,3,60.9458,83.0,94.0,84.0,85.0,"P2,P3,P6"
+A4,1,23.2315,37.0,92.0,35.0,78.0,P5

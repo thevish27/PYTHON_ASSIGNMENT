@@ -1,0 +1,14 @@
+INFO: Completed base_case.json: delivered=5 distance=214.5634 best_agent=A2
+INFO: Completed test_case_1.json: delivered=12 distance=294.9211 best_agent=A3
+INFO: Completed test_case_2.json: delivered=10 distance=254.0379 best_agent=A1
+INFO: Completed test_case_3.json: delivered=6 distance=159.5343 best_agent=A3
+INFO: Completed test_case_4.json: delivered=12 distance=276.8921 best_agent=A3
+INFO: Completed test_case_5.json: delivered=10 distance=272.561 best_agent=A3
+INFO: Completed test_case_6.json: delivered=9 distance=202.934 best_agent=A3
+INFO: Completed test_case_7.json: delivered=10 distance=204.3809 best_agent=A3
+INFO: Completed test_case_8.json: delivered=11 distance=238.8747 best_agent=A2
+INFO: Completed test_case_9.json: delivered=8 distance=191.3854 best_agent=A1
+INFO: Completed test_case_10.json: delivered=11 distance=267.5413 best_agent=A4
+INFO: Combined JSON report written to C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\report.json
+INFO: Combined CSV summary written to C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\output.csv
+INFO: Combined HTML report written to C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\report.html

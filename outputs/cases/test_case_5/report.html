@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4efe7;
+      --panel: #fffdf8;
+      --ink: #1d2a33;
+      --accent: #b85c38;
+      --accent-soft: #f2d6c8;
+      --line: #dccfc0;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, #fff7eb 0, transparent 26rem),
+        linear-gradient(180deg, #f8f3ec 0%, var(--bg) 100%);
+      color: var(--ink);
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .card, section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(29, 42, 51, 0.07);
+    }
+    .card {
+      padding: 18px;
+    }
+    .card .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: #6b6259;
+      margin-bottom: 8px;
+    }
+    .card .value {
+      font-size: 1.45rem;
+      color: var(--accent);
+      font-weight: bold;
+      word-break: break-word;
+    }
+    section {
+      padding: 18px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: #5f4737;
+      background: var(--accent-soft);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Delivery Report</h1>
+    <p>Single-case delivery execution summary.</p>
+    <div class="cards"><article class="card"><div class="label">Input File</div><div class="value">C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\data\test_case_5.json</div></article><article class="card"><div class="label">Packages Delivered</div><div class="value">10</div></article><article class="card"><div class="label">Total Distance</div><div class="value">272.561</div></article><article class="card"><div class="label">Efficiency</div><div class="value">0.0367</div></article><article class="card"><div class="label">Best Performing Agent</div><div class="value">A3</div></article></div>
+    
+        <section>
+          <h2>Agent Performance</h2>
+          <table>
+            <thead>
+              <tr><th>Agent</th><th>Packages</th><th>Total Distance</th><th>Start</th><th>Final</th><th>Packages Delivered</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>A1</td><td>0</td><td>0.0</td><td>3.0, 23.0</td><td>3.0, 23.0</td><td>-</td></tr><tr><td>A2</td><td>0</td><td>0.0</td><td>98.0, 40.0</td><td>98.0, 40.0</td><td>-</td></tr><tr><td>A3</td><td>5</td><td>109.0364</td><td>60.0, 28.0</td><td>47.0, 27.0</td><td>P1, P4, P5, P6, P8</td></tr><tr><td>A4</td><td>5</td><td>163.5246</td><td>12.0, 24.0</td><td>36.0, 100.0</td><td>P2, P3, P7, P9, P10</td></tr><tr><td>A5</td><td>0</td><td>0.0</td><td>86.0, 26.0</td><td>86.0, 26.0</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section>
+          <h2>Delivery Sequence</h2>
+          <table>
+            <thead>
+              <tr><th>Package</th><th>Agent</th><th>Warehouse</th><th>Pickup Distance</th><th>Delivery Distance</th><th>Total Distance</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>P1</td><td>A3</td><td>W1</td><td>16.1555</td><td>11.6619</td><td>27.8174</td></tr><tr><td>P2</td><td>A4</td><td>W5</td><td>65.3758</td><td>5.099</td><td>70.4749</td></tr><tr><td>P3</td><td>A4</td><td>W5</td><td>5.099</td><td>8.0</td><td>13.099</td></tr><tr><td>P4</td><td>A3</td><td>W1</td><td>11.6619</td><td>5.0</td><td>16.6619</td></tr><tr><td>P5</td><td>A3</td><td>W3</td><td>10.0499</td><td>4.4721</td><td>14.522</td></tr><tr><td>P6</td><td>A3</td><td>W1</td><td>11.6619</td><td>11.4018</td><td>23.0637</td></tr><tr><td>P7</td><td>A4</td><td>W5</td><td>8.0</td><td>9.8489</td><td>17.8489</td></tr><tr><td>P8</td><td>A3</td><td>W3</td><td>14.7648</td><td>12.2066</td><td>26.9714</td></tr><tr><td>P9</td><td>A4</td><td>W2</td><td>39.0</td><td>6.4031</td><td>45.4031</td></tr><tr><td>P10</td><td>A4</td><td>W2</td><td>6.4031</td><td>10.2956</td><td>16.6988</td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+  </main>
+</body>
+</html>

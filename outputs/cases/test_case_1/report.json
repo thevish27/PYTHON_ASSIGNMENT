@@ -1,0 +1,291 @@
+{
+  "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_1.json",
+  "warehouses": 5,
+  "agents": 4,
+  "packages": 12,
+  "packages_delivered": 12,
+  "total_distance": 294.9211,
+  "efficiency": 0.0407,
+  "best_performing_agent": "A3",
+  "assignments": {
+    "P1": "A3",
+    "P2": "A1",
+    "P3": "A3",
+    "P4": "A1",
+    "P5": "A3",
+    "P6": "A1",
+    "P7": "A3",
+    "P8": "A3",
+    "P9": "A3",
+    "P10": "A1",
+    "P11": "A3",
+    "P12": "A2"
+  },
+  "agent_summaries": [
+    {
+      "agent_id": "A1",
+      "start_location": [
+        89.0,
+        16.0
+      ],
+      "final_location": [
+        102.0,
+        0.0
+      ],
+      "packages_delivered": 4,
+      "total_distance": 75.8328,
+      "delivered_package_ids": [
+        "P2",
+        "P4",
+        "P6",
+        "P10"
+      ]
+    },
+    {
+      "agent_id": "A2",
+      "start_location": [
+        52.0,
+        21.0
+      ],
+      "final_location": [
+        40.0,
+        8.0
+      ],
+      "packages_delivered": 1,
+      "total_distance": 34.1565,
+      "delivered_package_ids": [
+        "P12"
+      ]
+    },
+    {
+      "agent_id": "A3",
+      "start_location": [
+        17.0,
+        17.0
+      ],
+      "final_location": [
+        7.0,
+        22.0
+      ],
+      "packages_delivered": 7,
+      "total_distance": 184.9318,
+      "delivered_package_ids": [
+        "P1",
+        "P3",
+        "P5",
+        "P7",
+        "P8",
+        "P9",
+        "P11"
+      ]
+    },
+    {
+      "agent_id": "A4",
+      "start_location": [
+        99.0,
+        83.0
+      ],
+      "final_location": [
+        99.0,
+        83.0
+      ],
+      "packages_delivered": 0,
+      "total_distance": 0.0,
+      "delivered_package_ids": []
+    }
+  ],
+  "delivery_sequence": [
+    {
+      "package_id": "P1",
+      "agent_id": "A3",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        14.0,
+        12.0
+      ],
+      "dropoff_location": [
+        12.0,
+        7.0
+      ],
+      "pickup_distance": 5.831,
+      "delivery_distance": 5.3852,
+      "total_distance": 11.2161
+    },
+    {
+      "package_id": "P2",
+      "agent_id": "A1",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        95.0,
+        4.0
+      ],
+      "dropoff_location": [
+        100.0,
+        1.0
+      ],
+      "pickup_distance": 13.4164,
+      "delivery_distance": 5.831,
+      "total_distance": 19.2474
+    },
+    {
+      "package_id": "P3",
+      "agent_id": "A3",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        14.0,
+        12.0
+      ],
+      "dropoff_location": [
+        24.0,
+        17.0
+      ],
+      "pickup_distance": 5.3852,
+      "delivery_distance": 11.1803,
+      "total_distance": 16.5655
+    },
+    {
+      "package_id": "P4",
+      "agent_id": "A1",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        95.0,
+        4.0
+      ],
+      "dropoff_location": [
+        87.0,
+        14.0
+      ],
+      "pickup_distance": 5.831,
+      "delivery_distance": 12.8062,
+      "total_distance": 18.6372
+    },
+    {
+      "package_id": "P5",
+      "agent_id": "A3",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        14.0,
+        12.0
+      ],
+      "dropoff_location": [
+        6.0,
+        2.0
+      ],
+      "pickup_distance": 11.1803,
+      "delivery_distance": 12.8062,
+      "total_distance": 23.9866
+    },
+    {
+      "package_id": "P6",
+      "agent_id": "A1",
+      "warehouse_id": "W3",
+      "pickup_location": [
+        86.0,
+        21.0
+      ],
+      "dropoff_location": [
+        83.0,
+        19.0
+      ],
+      "pickup_distance": 7.0711,
+      "delivery_distance": 3.6056,
+      "total_distance": 10.6766
+    },
+    {
+      "package_id": "P7",
+      "agent_id": "A3",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        14.0,
+        12.0
+      ],
+      "dropoff_location": [
+        10.0,
+        2.0
+      ],
+      "pickup_distance": 12.8062,
+      "delivery_distance": 10.7703,
+      "total_distance": 23.5766
+    },
+    {
+      "package_id": "P8",
+      "agent_id": "A3",
+      "warehouse_id": "W4",
+      "pickup_location": [
+        32.0,
+        5.0
+      ],
+      "dropoff_location": [
+        37.0,
+        13.0
+      ],
+      "pickup_distance": 22.2036,
+      "delivery_distance": 9.434,
+      "total_distance": 31.6376
+    },
+    {
+      "package_id": "P9",
+      "agent_id": "A3",
+      "warehouse_id": "W1",
+      "pickup_location": [
+        34.0,
+        29.0
+      ],
+      "dropoff_location": [
+        44.0,
+        35.0
+      ],
+      "pickup_distance": 16.2788,
+      "delivery_distance": 11.6619,
+      "total_distance": 27.9407
+    },
+    {
+      "package_id": "P10",
+      "agent_id": "A1",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        95.0,
+        4.0
+      ],
+      "dropoff_location": [
+        102.0,
+        0.0
+      ],
+      "pickup_distance": 19.2094,
+      "delivery_distance": 8.0623,
+      "total_distance": 27.2716
+    },
+    {
+      "package_id": "P11",
+      "agent_id": "A3",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        14.0,
+        12.0
+      ],
+      "dropoff_location": [
+        7.0,
+        22.0
+      ],
+      "pickup_distance": 37.8021,
+      "delivery_distance": 12.2066,
+      "total_distance": 50.0087
+    },
+    {
+      "package_id": "P12",
+      "agent_id": "A2",
+      "warehouse_id": "W4",
+      "pickup_location": [
+        32.0,
+        5.0
+      ],
+      "dropoff_location": [
+        40.0,
+        8.0
+      ],
+      "pickup_distance": 25.6125,
+      "delivery_distance": 8.544,
+      "total_distance": 34.1565
+    }
+  ]
+}

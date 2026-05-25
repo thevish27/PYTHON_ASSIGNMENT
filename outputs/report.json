@@ -1,0 +1,112 @@
+{
+  "mode": "run_all",
+  "total_cases": 11,
+  "successful_cases": 11,
+  "failed_cases": 0,
+  "total_packages_delivered": 104,
+  "total_distance": 2577.6261,
+  "overall_efficiency": 0.0403,
+  "best_case_by_efficiency": "test_case_7.json",
+  "longest_distance_case": "test_case_1.json",
+  "case_summaries": [
+    {
+      "case_name": "base_case.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\base_case.json",
+      "packages_delivered": 5,
+      "total_distance": 214.5634,
+      "efficiency": 0.0233,
+      "best_performing_agent": "A2",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\base_case"
+    },
+    {
+      "case_name": "test_case_1.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_1.json",
+      "packages_delivered": 12,
+      "total_distance": 294.9211,
+      "efficiency": 0.0407,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_1"
+    },
+    {
+      "case_name": "test_case_2.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_2.json",
+      "packages_delivered": 10,
+      "total_distance": 254.0379,
+      "efficiency": 0.0394,
+      "best_performing_agent": "A1",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_2"
+    },
+    {
+      "case_name": "test_case_3.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_3.json",
+      "packages_delivered": 6,
+      "total_distance": 159.5343,
+      "efficiency": 0.0376,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_3"
+    },
+    {
+      "case_name": "test_case_4.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_4.json",
+      "packages_delivered": 12,
+      "total_distance": 276.8921,
+      "efficiency": 0.0433,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_4"
+    },
+    {
+      "case_name": "test_case_5.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_5.json",
+      "packages_delivered": 10,
+      "total_distance": 272.561,
+      "efficiency": 0.0367,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_5"
+    },
+    {
+      "case_name": "test_case_6.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_6.json",
+      "packages_delivered": 9,
+      "total_distance": 202.934,
+      "efficiency": 0.0443,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_6"
+    },
+    {
+      "case_name": "test_case_7.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_7.json",
+      "packages_delivered": 10,
+      "total_distance": 204.3809,
+      "efficiency": 0.0489,
+      "best_performing_agent": "A3",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_7"
+    },
+    {
+      "case_name": "test_case_8.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_8.json",
+      "packages_delivered": 11,
+      "total_distance": 238.8747,
+      "efficiency": 0.046,
+      "best_performing_agent": "A2",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_8"
+    },
+    {
+      "case_name": "test_case_9.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_9.json",
+      "packages_delivered": 8,
+      "total_distance": 191.3854,
+      "efficiency": 0.0418,
+      "best_performing_agent": "A1",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_9"
+    },
+    {
+      "case_name": "test_case_10.json",
+      "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_10.json",
+      "packages_delivered": 11,
+      "total_distance": 267.5413,
+      "efficiency": 0.0411,
+      "best_performing_agent": "A4",
+      "case_output_dir": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\outputs\\cases\\test_case_10"
+    }
+  ]
+}

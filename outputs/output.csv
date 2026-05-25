@@ -1,0 +1,12 @@
+case_name,packages_delivered,total_distance,efficiency,best_performing_agent,case_output_dir
+base_case.json,5,214.5634,0.0233,A2,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\base_case
+test_case_1.json,12,294.9211,0.0407,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_1
+test_case_2.json,10,254.0379,0.0394,A1,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_2
+test_case_3.json,6,159.5343,0.0376,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_3
+test_case_4.json,12,276.8921,0.0433,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_4
+test_case_5.json,10,272.561,0.0367,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_5
+test_case_6.json,9,202.934,0.0443,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_6
+test_case_7.json,10,204.3809,0.0489,A3,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_7
+test_case_8.json,11,238.8747,0.046,A2,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_8
+test_case_9.json,8,191.3854,0.0418,A1,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_9
+test_case_10.json,11,267.5413,0.0411,A4,C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_10

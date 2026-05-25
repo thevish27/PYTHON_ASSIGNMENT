@@ -1,0 +1,305 @@
+{
+  "input_file": "C:\\Users\\vaish\\Downloads\\PYTHON_ASSIGNMENT\\delivery_system\\data\\test_case_4.json",
+  "warehouses": 5,
+  "agents": 5,
+  "packages": 12,
+  "packages_delivered": 12,
+  "total_distance": 276.8921,
+  "efficiency": 0.0433,
+  "best_performing_agent": "A3",
+  "assignments": {
+    "P1": "A2",
+    "P2": "A3",
+    "P3": "A1",
+    "P4": "A1",
+    "P5": "A2",
+    "P6": "A1",
+    "P7": "A3",
+    "P8": "A3",
+    "P9": "A3",
+    "P10": "A2",
+    "P11": "A3",
+    "P12": "A3"
+  },
+  "agent_summaries": [
+    {
+      "agent_id": "A1",
+      "start_location": [
+        56.0,
+        80.0
+      ],
+      "final_location": [
+        85.0,
+        72.0
+      ],
+      "packages_delivered": 3,
+      "total_distance": 69.9589,
+      "delivered_package_ids": [
+        "P3",
+        "P4",
+        "P6"
+      ]
+    },
+    {
+      "agent_id": "A2",
+      "start_location": [
+        56.0,
+        62.0
+      ],
+      "final_location": [
+        93.0,
+        41.0
+      ],
+      "packages_delivered": 3,
+      "total_distance": 69.1655,
+      "delivered_package_ids": [
+        "P1",
+        "P5",
+        "P10"
+      ]
+    },
+    {
+      "agent_id": "A3",
+      "start_location": [
+        25.0,
+        39.0
+      ],
+      "final_location": [
+        37.0,
+        72.0
+      ],
+      "packages_delivered": 6,
+      "total_distance": 137.7677,
+      "delivered_package_ids": [
+        "P2",
+        "P7",
+        "P8",
+        "P9",
+        "P11",
+        "P12"
+      ]
+    },
+    {
+      "agent_id": "A4",
+      "start_location": [
+        70.0,
+        4.0
+      ],
+      "final_location": [
+        70.0,
+        4.0
+      ],
+      "packages_delivered": 0,
+      "total_distance": 0.0,
+      "delivered_package_ids": []
+    },
+    {
+      "agent_id": "A5",
+      "start_location": [
+        6.0,
+        35.0
+      ],
+      "final_location": [
+        6.0,
+        35.0
+      ],
+      "packages_delivered": 0,
+      "total_distance": 0.0,
+      "delivered_package_ids": []
+    }
+  ],
+  "delivery_sequence": [
+    {
+      "package_id": "P1",
+      "agent_id": "A2",
+      "warehouse_id": "W4",
+      "pickup_location": [
+        95.0,
+        45.0
+      ],
+      "dropoff_location": [
+        97.0,
+        43.0
+      ],
+      "pickup_distance": 42.5441,
+      "delivery_distance": 2.8284,
+      "total_distance": 45.3725
+    },
+    {
+      "package_id": "P2",
+      "agent_id": "A3",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        34.0,
+        36.0
+      ],
+      "dropoff_location": [
+        39.0,
+        29.0
+      ],
+      "pickup_distance": 9.4868,
+      "delivery_distance": 8.6023,
+      "total_distance": 18.0892
+    },
+    {
+      "package_id": "P3",
+      "agent_id": "A1",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        79.0,
+        75.0
+      ],
+      "dropoff_location": [
+        70.0,
+        85.0
+      ],
+      "pickup_distance": 23.5372,
+      "delivery_distance": 13.4536,
+      "total_distance": 36.9908
+    },
+    {
+      "package_id": "P4",
+      "agent_id": "A1",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        79.0,
+        75.0
+      ],
+      "dropoff_location": [
+        84.0,
+        71.0
+      ],
+      "pickup_distance": 13.4536,
+      "delivery_distance": 6.4031,
+      "total_distance": 19.8567
+    },
+    {
+      "package_id": "P5",
+      "agent_id": "A2",
+      "warehouse_id": "W4",
+      "pickup_location": [
+        95.0,
+        45.0
+      ],
+      "dropoff_location": [
+        103.0,
+        47.0
+      ],
+      "pickup_distance": 2.8284,
+      "delivery_distance": 8.2462,
+      "total_distance": 11.0746
+    },
+    {
+      "package_id": "P6",
+      "agent_id": "A1",
+      "warehouse_id": "W5",
+      "pickup_location": [
+        79.0,
+        75.0
+      ],
+      "dropoff_location": [
+        85.0,
+        72.0
+      ],
+      "pickup_distance": 6.4031,
+      "delivery_distance": 6.7082,
+      "total_distance": 13.1113
+    },
+    {
+      "package_id": "P7",
+      "agent_id": "A3",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        34.0,
+        36.0
+      ],
+      "dropoff_location": [
+        24.0,
+        43.0
+      ],
+      "pickup_distance": 8.6023,
+      "delivery_distance": 12.2066,
+      "total_distance": 20.8089
+    },
+    {
+      "package_id": "P8",
+      "agent_id": "A3",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        34.0,
+        36.0
+      ],
+      "dropoff_location": [
+        24.0,
+        35.0
+      ],
+      "pickup_distance": 12.2066,
+      "delivery_distance": 10.0499,
+      "total_distance": 22.2564
+    },
+    {
+      "package_id": "P9",
+      "agent_id": "A3",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        34.0,
+        36.0
+      ],
+      "dropoff_location": [
+        24.0,
+        39.0
+      ],
+      "pickup_distance": 10.0499,
+      "delivery_distance": 10.4403,
+      "total_distance": 20.4902
+    },
+    {
+      "package_id": "P10",
+      "agent_id": "A2",
+      "warehouse_id": "W4",
+      "pickup_location": [
+        95.0,
+        45.0
+      ],
+      "dropoff_location": [
+        93.0,
+        41.0
+      ],
+      "pickup_distance": 8.2462,
+      "delivery_distance": 4.4721,
+      "total_distance": 12.7183
+    },
+    {
+      "package_id": "P11",
+      "agent_id": "A3",
+      "warehouse_id": "W2",
+      "pickup_location": [
+        34.0,
+        36.0
+      ],
+      "dropoff_location": [
+        44.0,
+        42.0
+      ],
+      "pickup_distance": 10.4403,
+      "delivery_distance": 11.6619,
+      "total_distance": 22.1022
+    },
+    {
+      "package_id": "P12",
+      "agent_id": "A3",
+      "warehouse_id": "W1",
+      "pickup_location": [
+        45.0,
+        66.0
+      ],
+      "dropoff_location": [
+        37.0,
+        72.0
+      ],
+      "pickup_distance": 24.0208,
+      "delivery_distance": 10.0,
+      "total_distance": 34.0208
+    }
+  ]
+}

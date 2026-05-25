@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery Batch Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4efe7;
+      --panel: #fffdf8;
+      --ink: #1d2a33;
+      --accent: #b85c38;
+      --accent-soft: #f2d6c8;
+      --line: #dccfc0;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, #fff7eb 0, transparent 26rem),
+        linear-gradient(180deg, #f8f3ec 0%, var(--bg) 100%);
+      color: var(--ink);
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .card, section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(29, 42, 51, 0.07);
+    }
+    .card {
+      padding: 18px;
+    }
+    .card .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: #6b6259;
+      margin-bottom: 8px;
+    }
+    .card .value {
+      font-size: 1.45rem;
+      color: var(--accent);
+      font-weight: bold;
+      word-break: break-word;
+    }
+    section {
+      padding: 18px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: #5f4737;
+      background: var(--accent-soft);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Delivery Batch Report</h1>
+    <p>Combined results across every detected delivery input file.</p>
+    <div class="cards"><article class="card"><div class="label">Total Cases</div><div class="value">11</div></article><article class="card"><div class="label">Packages Delivered</div><div class="value">104</div></article><article class="card"><div class="label">Total Distance</div><div class="value">2577.6261</div></article><article class="card"><div class="label">Overall Efficiency</div><div class="value">0.0403</div></article><article class="card"><div class="label">Best Case</div><div class="value">test_case_7.json</div></article></div>
+    
+        <section>
+          <h2>Case Summaries</h2>
+          <table>
+            <thead>
+              <tr><th>Case</th><th>Packages Delivered</th><th>Total Distance</th><th>Efficiency</th><th>Best Agent</th><th>Output Folder</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>base_case.json</td><td>5</td><td>214.5634</td><td>0.0233</td><td>A2</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\base_case</td></tr><tr><td>test_case_1.json</td><td>12</td><td>294.9211</td><td>0.0407</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_1</td></tr><tr><td>test_case_2.json</td><td>10</td><td>254.0379</td><td>0.0394</td><td>A1</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_2</td></tr><tr><td>test_case_3.json</td><td>6</td><td>159.5343</td><td>0.0376</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_3</td></tr><tr><td>test_case_4.json</td><td>12</td><td>276.8921</td><td>0.0433</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_4</td></tr><tr><td>test_case_5.json</td><td>10</td><td>272.561</td><td>0.0367</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_5</td></tr><tr><td>test_case_6.json</td><td>9</td><td>202.934</td><td>0.0443</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_6</td></tr><tr><td>test_case_7.json</td><td>10</td><td>204.3809</td><td>0.0489</td><td>A3</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_7</td></tr><tr><td>test_case_8.json</td><td>11</td><td>238.8747</td><td>0.046</td><td>A2</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_8</td></tr><tr><td>test_case_9.json</td><td>8</td><td>191.3854</td><td>0.0418</td><td>A1</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_9</td></tr><tr><td>test_case_10.json</td><td>11</td><td>267.5413</td><td>0.0411</td><td>A4</td><td>C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\outputs\cases\test_case_10</td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+  </main>
+</body>
+</html>

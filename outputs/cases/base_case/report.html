@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4efe7;
+      --panel: #fffdf8;
+      --ink: #1d2a33;
+      --accent: #b85c38;
+      --accent-soft: #f2d6c8;
+      --line: #dccfc0;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, #fff7eb 0, transparent 26rem),
+        linear-gradient(180deg, #f8f3ec 0%, var(--bg) 100%);
+      color: var(--ink);
+    }
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    h1, h2 {
+      margin: 0 0 12px;
+      letter-spacing: 0.02em;
+    }
+    p {
+      margin: 0 0 24px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .card, section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(29, 42, 51, 0.07);
+    }
+    .card {
+      padding: 18px;
+    }
+    .card .label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: #6b6259;
+      margin-bottom: 8px;
+    }
+    .card .value {
+      font-size: 1.45rem;
+      color: var(--accent);
+      font-weight: bold;
+      word-break: break-word;
+    }
+    section {
+      padding: 18px;
+      margin-bottom: 18px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: "Segoe UI", sans-serif;
+      font-size: 0.94rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: #5f4737;
+      background: var(--accent-soft);
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Delivery Report</h1>
+    <p>Single-case delivery execution summary.</p>
+    <div class="cards"><article class="card"><div class="label">Input File</div><div class="value">C:\Users\vaish\Downloads\PYTHON_ASSIGNMENT\delivery_system\data\base_case.json</div></article><article class="card"><div class="label">Packages Delivered</div><div class="value">5</div></article><article class="card"><div class="label">Total Distance</div><div class="value">214.5634</div></article><article class="card"><div class="label">Efficiency</div><div class="value">0.0233</div></article><article class="card"><div class="label">Best Performing Agent</div><div class="value">A2</div></article></div>
+    
+        <section>
+          <h2>Agent Performance</h2>
+          <table>
+            <thead>
+              <tr><th>Agent</th><th>Packages</th><th>Total Distance</th><th>Start</th><th>Final</th><th>Packages Delivered</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>A1</td><td>2</td><td>121.2132</td><td>5.0, 5.0</td><td>10.0, 10.0</td><td>P1, P4</td></tr><tr><td>A2</td><td>2</td><td>79.2081</td><td>60.0, 60.0</td><td>40.0, 80.0</td><td>P2, P5</td></tr><tr><td>A3</td><td>1</td><td>14.1421</td><td>95.0, 30.0</td><td>105.0, 20.0</td><td>P3</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section>
+          <h2>Delivery Sequence</h2>
+          <table>
+            <thead>
+              <tr><th>Package</th><th>Agent</th><th>Warehouse</th><th>Pickup Distance</th><th>Delivery Distance</th><th>Total Distance</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>P1</td><td>A1</td><td>W1</td><td>7.0711</td><td>50.0</td><td>57.0711</td></tr><tr><td>P2</td><td>A2</td><td>W2</td><td>18.0278</td><td>25.0</td><td>43.0278</td></tr><tr><td>P3</td><td>A3</td><td>W3</td><td>7.0711</td><td>7.0711</td><td>14.1421</td></tr><tr><td>P4</td><td>A1</td><td>W1</td><td>50.0</td><td>14.1421</td><td>64.1421</td></tr><tr><td>P5</td><td>A2</td><td>W2</td><td>25.0</td><td>11.1803</td><td>36.1803</td></tr>
+            </tbody>
+          </table>
+        </section>
+        
+  </main>
+</body>
+</html>
